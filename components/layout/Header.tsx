@@ -45,6 +45,8 @@ export default function Header() {
                         { href: "/", label: t("nav.home", "หน้าแรก") },
                         { href: "/shop", label: t("nav.shop", "สินค้าทั้งหมด") },
                         { href: "/lookbook", label: t("nav.lookbook", "ลุคบุ๊ค") },
+                        { href: "/about", label: t("nav.about", "เกี่ยวกับเรา") },
+                        { href: "/contact", label: t("nav.contact", "ติดต่อเรา") },
                     ].map((link) => (
                         <Link
                             key={link.href}
@@ -147,6 +149,9 @@ export default function Header() {
                             { href: "/", label: t("nav.home", "หน้าแรก") },
                             { href: "/shop", label: t("nav.shop", "สินค้าทั้งหมด") },
                             { href: "/lookbook", label: t("nav.lookbook", "ลุคบุ๊ค") },
+                            { href: "/about", label: t("nav.about", "เกี่ยวกับเรา") },
+                            { href: "/contact", label: t("nav.contact", "ติดต่อเรา") },
+                            { href: "/track", label: t("nav.track", "ติดตามคำสั่งซื้อ") },
                             { href: "/wishlist", label: t("nav.wishlist", "รายการโปรด") },
                             { href: isAuthenticated ? "/profile" : "/login", label: isAuthenticated ? t("nav.profile", "โปรไฟล์") : t("nav.login", "เข้าสู่ระบบ") },
                         ].map((link) => (

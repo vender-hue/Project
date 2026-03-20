@@ -49,11 +49,10 @@ export default function Footer() {
                     <div>
                         <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-neutral-300">เกี่ยวกับเรา</h4>
                         <ul className="mt-5 space-y-3">
-                            {["เกี่ยวกับ VELURA", "ความยั่งยืน", "ร่วมงานกับเรา", "ติดต่อเรา"].map((item) => (
-                                <li key={item}>
-                                    <span className="text-sm cursor-pointer transition-colors duration-300 hover:text-white">{item}</span>
-                                </li>
-                            ))}
+                            <li><Link href="/about" className="text-sm transition-colors duration-300 hover:text-white">เกี่ยวกับ VELURA</Link></li>
+                            <li><Link href="/contact" className="text-sm transition-colors duration-300 hover:text-white">ติดต่อเรา</Link></li>
+                            <li><Link href="/track" className="text-sm transition-colors duration-300 hover:text-white">ติดตามคำสั่งซื้อ</Link></li>
+                            <li><Link href="/lookbook" className="text-sm transition-colors duration-300 hover:text-white">ลุคบุ๊ค</Link></li>
                         </ul>
                     </div>
 
@@ -67,7 +66,7 @@ export default function Footer() {
                                 placeholder="อีเมลของคุณ"
                                 className="flex-1 rounded-xl border border-neutral-800 bg-neutral-900 px-4 py-2.5 text-sm text-white placeholder:text-neutral-600 transition-all duration-300 focus:border-brand-500 focus:outline-none focus:ring-1 focus:ring-brand-500"
                             />
-                            <button className="btn-shine rounded-xl bg-brand-500 px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 hover:bg-brand-600">
+                            <button className="btn-shine rounded-xl bg-brand-500 px-6 py-2.5 text-sm font-bold text-white transition-all duration-300 hover:bg-brand-600 whitespace-nowrap flex-shrink-0">
                                 สมัคร
                             </button>
                         </div>

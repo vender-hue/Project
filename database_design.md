@@ -283,7 +283,11 @@ erDiagram
 ## 3. Data Schema
 
 ```sql
+-- =============================================
+-- VELURA Fashion E-Commerce Database Schema
+-- =============================================
 
+-- ตาราง: ผู้ใช้งาน
 CREATE TABLE users (
     user_id       INT           PRIMARY KEY AUTO_INCREMENT,
     username      VARCHAR(50)   NOT NULL UNIQUE,
